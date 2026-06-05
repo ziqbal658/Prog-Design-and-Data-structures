@@ -1,0 +1,16 @@
+
+            if (op == 'i') {
+                myStack.push(word);
+            }
+            else if (op == 'r') {
+                if (!myStack.empty()) {
+                    string expected = myStack.top();
+                    myStack.pop();
+                    if (word != expected) {
+                        failed = true;
+                    }
+                } else {
+                    failed = true;
+                }
+            }
+            

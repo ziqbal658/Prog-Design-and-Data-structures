@@ -1,0 +1,30 @@
+4
+i cat
+i dog
+r dog
+r cat
+6
+i sunshine
+i apple
+i street
+r street
+r apple
+r sunshine
+2
+i red
+r red
+3
+i blue
+i green
+r green
+5
+i book
+i pen
+i paper
+r paper
+r pen
+4
+i music
+i dance
+r dance
+r music

@@ -1,0 +1,14 @@
+5
+i book
+i pen
+i paper
+r pen
+r book
+7
+i book
+i pen
+i paper
+r pen
+r book
+r book
+r book
